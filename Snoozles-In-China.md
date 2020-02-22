@@ -3,6 +3,7 @@ Welcome to the Snoozles wiki!
 # 购买方式
 
 ## WeChat
+
     微信号搜索snoozles-latex
 
 ## Taobao
@@ -13,5 +14,6 @@ Welcome to the Snoozles wiki!
 ### 手机店铺
 淘口令：
 > ￥bWfv1fR4Mb5￥
+
 手机店铺链接：
 > https://m.tb.cn/h.V27mY28?sm=d32599
