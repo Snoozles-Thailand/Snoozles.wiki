@@ -4,7 +4,7 @@ Welcome to the Snoozles wiki!
 
 ## WeChat
 
-    微信号搜索snoozles-latex
+    微信号搜索：snoozles-latex，支持商务合作。
 
 ## Taobao
 
